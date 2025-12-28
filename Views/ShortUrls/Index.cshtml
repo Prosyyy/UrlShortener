@@ -1,0 +1,17 @@
+﻿@{
+    ViewData["Title"] = "Сократитель";
+}
+
+<div style="max-width: 500px; margin: 50px auto; padding: 20px; border: 1px solid #ccc; border-radius: 8px;">
+    <h2>🔗 Введите ссылку</h2>
+    <form method="post" action="/ShortUrls/Create">
+        <input type="text" name="url"
+               placeholder="https://example.com"
+               style="width: 100%; padding: 10px; margin: 10px 0; font-size: 16px;"
+               value="https://example.com" required />
+        <button type="submit"
+                style="width: 100%; padding: 12px; background: #28a745; color: white; border: none; font-size: 16px;">
+            Сократить
+        </button>
+    </form>
+</div>
